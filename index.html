@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Affordable typing and administrative support from Your Digital Assistant.">
+  <title>Your Digital Assistant | Typing & Admin Services</title>
+  <style>
+    :root{--ink:#1d2b36;--muted:#63717c;--navy:#20384b;--gold:#c6a46a;--cream:#f7f5f0;--white:#fff;--line:#e6e2da}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit} .wrap{width:min(1100px,92%);margin:auto}
+    header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
+    .brand{font-family:Georgia,serif;font-size:20px;font-weight:bold;color:var(--navy);text-decoration:none}
+    .navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{text-decoration:none;font-size:14px;color:var(--muted)}
+    .hero{background:var(--navy);color:white;padding:76px 0 72px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(255,255,255,.15);border-radius:50%;right:-90px;top:-110px;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 75px rgba(255,255,255,.02)}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;color:#e3c995;font-size:12px;font-weight:bold}
+    h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15}
+    h1{font-size:clamp(40px,6vw,66px);max-width:700px;margin:16px 0}
+    .hero p{max-width:580px;color:#e0e7ec;font-size:18px}
+    .btn{display:inline-block;border:0;border-radius:4px;padding:13px 20px;text-decoration:none;font-weight:bold;cursor:pointer}
+    .btn-gold{background:var(--gold);color:#172b3a}.btn-light{border:1px solid rgba(255,255,255,.55);color:white;margin-left:8px}
+    section{padding:66px 0}.section-head{max-width:650px;margin-bottom:30px}
+    .section-head h2{font-size:clamp(30px,4vw,42px);margin:8px 0 12px;color:var(--navy)}
+    .section-head p,.muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid var(--line);padding:24px;border-radius:8px}
+    .symbol{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#f2eadc;color:#8b6b37;font-size:20px}
+    .card h3{font-size:22px;margin:16px 0 6px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .price{font-family:Georgia,serif;font-size:25px;color:var(--navy);margin-top:17px}
+    .note{font-size:13px;color:var(--muted);margin-top:18px}
+    .about{background:#fff}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .about-panel{background:var(--cream);padding:30px;border-left:3px solid var(--gold);border-radius:5px}
+    .ticks{padding:0;list-style:none}.ticks li{margin:10px 0}.ticks li:before{content:"✓";color:#96723d;font-weight:bold;margin-right:10px}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:start}
+    .contact-box{background:var(--navy);color:white;padding:28px;border-radius:8px}
+    .contact-box p{color:#dce4e9}.contact-box a{color:#f1d6a5}
+    form{background:white;border:1px solid var(--line);border-radius:8px;padding:26px}
+    label{display:block;font-weight:bold;font-size:14px;margin:13px 0 6px}
+    input,select,textarea{width:100%;padding:12px;border:1px solid #d8dce0;border-radius:4px;font:inherit;background:#fff;color:var(--ink)}
+    textarea{min-height:115px;resize:vertical}
+    .form-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+    .btn-dark{background:var(--navy);color:white}.btn-outline{background:white;border:1px solid var(--navy);color:var(--navy)}
+    footer{background:#172b3a;color:#dce4e9;padding:25px 0;font-size:13px}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}.cards{grid-template-columns:1fr 1fr}.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:58px 0}}
+    @media(max-width:500px){.cards{grid-template-columns:1fr}.btn-light{margin:10px 0 0}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">Your Digital Assistant</a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#services">Services & prices</a><a href="#about">About</a><a href="#contact">Enquire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Typing • Documents • Admin support</div>
+        <h1>Making your paperwork feel simpler.</h1>
+        <p>Friendly, affordable help with typing and everyday document tasks — all arranged online and from the comfort of your home.</p>
+        <a class="btn btn-gold" href="#contact">Request a quote</a>
+        <a class="btn btn-light" href="#services">View services</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What I can help with</div>
+          <h2>Simple services. Clear prices.</h2>
+          <p>Choose a service below and send an enquiry. Final prices can depend on document length, urgency and complexity.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="symbol">✎</div><h3>Typing handwritten notes</h3><p>Turn clear handwritten pages into neat digital documents.</p><div class="price">From R20</div></article>
+          <article class="card"><div class="symbol">▤</div><h3>Letters & documents</h3><p>Typing of basic letters and short documents from information you provide.</p><div class="price">From R20</div></article>
+          <article class="card"><div class="symbol">▣</div><h3>CV formatting</h3><p>Improve the layout and presentation of the information in your CV.</p><div class="price">From R40</div></article>
+          <article class="card"><div class="symbol">▦</div><h3>Basic data capturing</h3><p>Organise supplied information into simple tables or spreadsheets.</p><div class="price">From R30</div></article>
+          <article class="card"><div class="symbol">✧</div><h3>Document formatting</h3><p>Make headings, spacing and page layout consistent and easy to read.</p><div class="price">From R30</div></article>
+          <article class="card"><div class="symbol">✉</div><h3>Custom admin requests</h3><p>Have a small typing or document task in mind? Ask for a quote.</p><div class="price">Ask for a quote</div></article>
+        </div>
+        <p class="note">Prices are starting estimates in South African rand (ZAR). A quote will be confirmed before work begins. No official, legal or certified services are offered.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">A little about the service</div>
+          <h2>Careful work, one document at a time.</h2>
+          <p class="muted">Your Digital Assistant offers approachable typing and basic admin support for individuals, students and small businesses. Send the task details first so the scope, price and delivery time can be agreed before work starts.</p>
+          <ul class="ticks"><li>Clear, upfront quotes</li><li>Neat and organised documents</li><li>Online enquiries by WhatsApp or email</li><li>Your information handled respectfully</li></ul>
+        </div>
+        <div class="about-panel">
+          <h3>How it works</h3>
+          <p><strong>01 — Enquire</strong><br><span class="muted">Tell me what you need and how many pages or items are involved.</span></p>
+          <p><strong>02 — Confirm</strong><br><span class="muted">Receive a price and estimated completion time before agreeing.</span></p>
+          <p><strong>03 — Receive</strong><br><span class="muted">The completed document is sent digitally using the agreed method.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Let's get started</div>
+          <h2>Tell me what you need.</h2>
+          <p>Complete the enquiry below. You can send it through WhatsApp or email once the contact details have been added.</p>
+        </div>
+        <div class="contact-grid">
+          <aside class="contact-box">
+            <h3>Contact Your Digital Assistant</h3>
+            <p>For a quicker quote, include the service you need, the number of pages or items, and your preferred deadline.</p>
+            <p><strong>WhatsApp:</strong><br><a id="waDisplay" href="#contact">Add your WhatsApp number</a></p>
+            <p><strong>Email:</strong><br><a id="emailDisplay" href="#contact">Add your business email</a></p>
+            <p class="note" style="color:#dce4e9">Please don't send passwords, banking PINs, OTPs or unnecessary sensitive personal information.</p>
+          </aside>
+          <form id="enquiryForm">
+            <label for="customerName">Your name</label>
+            <input id="customerName" name="customerName" autocomplete="name" required placeholder="Enter your name">
+            <label for="service">Which service do you need?</label>
+            <select id="service" name="service" required>
+              <option value="">Choose a service</option>
+              <option>Typing handwritten notes</option><option>Letters & documents</option>
+              <option>CV formatting</option><option>Basic data capturing</option>
+              <option>Document formatting</option><option>Custom admin request</option>
+            </select>
+            <label for="details">Tell me a little more</label>
+            <textarea id="details" name="details" required placeholder="For example: 3 handwritten pages to type, needed by Friday."></textarea>
+            <label for="deadline">Preferred deadline (optional)</label>
+            <input id="deadline" name="deadline" placeholder="e.g. Friday afternoon">
+            <div class="form-actions">
+              <button class="btn btn-dark" type="button" id="sendWhatsApp">Send via WhatsApp</button>
+              <button class="btn btn-outline" type="button" id="sendEmail">Send via email</button>
+            </div>
+            <p class="note">Your enquiry opens a message in your chosen app. It is not sent automatically.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><span>© <span id="year"></span> Your Digital Assistant</span><span>Typing & basic administrative services</span></div></footer>
+
+  <script>
+    // SETUP: Replace these two values with your business contact details.
+    // WhatsApp number format: country code + number, digits only (South Africa: 27..., without the first 0).
+    const WHATSAPP_NUMBER = "ADD_YOUR_NUMBER";
+    const BUSINESS_EMAIL = "ADD_YOUR_EMAIL";
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const waReady = /^\d{10,15}$/.test(WHATSAPP_NUMBER);
+    const emailReady = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(BUSINESS_EMAIL);
+    const waDisplay = document.getElementById("waDisplay");
+    const emailDisplay = document.getElementById("emailDisplay");
+    if (waReady) { waDisplay.textContent = "+" + WHATSAPP_NUMBER; waDisplay.href = "https://wa.me/" + WHATSAPP_NUMBER; }
+    if (emailReady) { emailDisplay.textContent = BUSINESS_EMAIL; emailDisplay.href = "mailto:" + BUSINESS_EMAIL; }
+
+    function getMessage() {
+      const name = document.getElementById("customerName").value.trim();
+      const service = document.getElementById("service").value;
+      const details = document.getElementById("details").value.trim();
+      const deadline = document.getElementById("deadline").value.trim();
+      if (!name || !service || !details) { alert("Please enter your name, choose a service and describe the task."); return null; }
+      return `Hello Your Digital Assistant. My name is ${name}. I am enquiring about: ${service}. Details: ${details}. Preferred deadline: ${deadline || "Not specified"}. Please let me know the price and estimated completion time.`;
+    }
+    document.getElementById("sendWhatsApp").addEventListener("click", () => {
+      const msg = getMessage(); if (!msg) return;
+      if (!waReady) { alert("Please add your WhatsApp number in the website setup section first."); return; }
+      window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+    });
+    document.getElementById("sendEmail").addEventListener("click", () => {
+      const msg = getMessage(); if (!msg) return;
+      if (!emailReady) { alert("Please add your business email in the website setup section first."); return; }
+      window.location.href = "mailto:" + BUSINESS_EMAIL + "?subject=" + encodeURIComponent("Service enquiry - Your Digital Assistant") + "&body=" + encodeURIComponent(msg);
+    });
+  </script>
+</body>
+</html>
