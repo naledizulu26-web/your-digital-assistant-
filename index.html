@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Affordable typing and administrative support from Your Digital Assistant.">
-  <title>Your Digital Assistant | Typing & Admin Services</title>
+  <meta name="description" content="Affordable typing and administrative support from Naledi's Digital Assistant.">
+  <title>Naledi's Digital Assistant | Typing & Admin Services</title>
   <style>
     :root{--ink:#1d2b36;--muted:#63717c;--navy:#20384b;--gold:#c6a46a;--cream:#f7f5f0;--white:#fff;--line:#e6e2da}
     *{box-sizing:border-box} html{scroll-behavior:smooth}
@@ -52,7 +52,7 @@
 <body>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#">Your Digital Assistant</a>
+      <a class="brand" href="#">Naledi's Digital Assistant</a>
       <nav class="navlinks" aria-label="Main navigation">
         <a href="#services">Services & prices</a><a href="#about">About</a><a href="#contact">Enquire</a>
       </nav>
@@ -94,7 +94,7 @@
         <div>
           <div class="eyebrow">A little about the service</div>
           <h2>Careful work, one document at a time.</h2>
-          <p class="muted">Your Digital Assistant offers approachable typing and basic admin support for individuals, students and small businesses. Send the task details first so the scope, price and delivery time can be agreed before work starts.</p>
+          <p class="muted">Naledi's Digital Assistant offers approachable typing and basic admin support for individuals, students and small businesses. Send the task details first so the scope, price and delivery time can be agreed before work starts.</p>
           <ul class="ticks"><li>Clear, upfront quotes</li><li>Neat and organised documents</li><li>Online enquiries by WhatsApp or email</li><li>Your information handled respectfully</li></ul>
         </div>
         <div class="about-panel">
@@ -115,7 +115,7 @@
         </div>
         <div class="contact-grid">
           <aside class="contact-box">
-            <h3>Contact Your Digital Assistant</h3>
+            <h3>Contact Naledi's Digital Assistant</h3>
             <p>For a quicker quote, include the service you need, the number of pages or items, and your preferred deadline.</p>
             <p><strong>WhatsApp:</strong><br><a id="waDisplay" href="#contact">Add your WhatsApp number</a></p>
             <p><strong>Email:</strong><br><a id="emailDisplay" href="#contact">Add your business email</a></p>
@@ -146,7 +146,7 @@
     </section>
   </main>
 
-  <footer><div class="wrap"><span>© <span id="year"></span> Your Digital Assistant</span><span>Typing & basic administrative services</span></div></footer>
+  <footer><div class="wrap"><span>© <span id="year"></span> Naledi's Digital Assistant</span><span>Typing & basic administrative services</span></div></footer>
 
   <script>
     // SETUP: Replace these two values with your business contact details.
@@ -168,7 +168,7 @@
       const details = document.getElementById("details").value.trim();
       const deadline = document.getElementById("deadline").value.trim();
       if (!name || !service || !details) { alert("Please enter your name, choose a service and describe the task."); return null; }
-      return `Hello Your Digital Assistant. My name is ${name}. I am enquiring about: ${service}. Details: ${details}. Preferred deadline: ${deadline || "Not specified"}. Please let me know the price and estimated completion time.`;
+      return `Hello Naledi's Digital Assistant. My name is ${name}. I am enquiring about: ${service}. Details: ${details}. Preferred deadline: ${deadline || "Not specified"}. Please let me know the price and estimated completion time.`;
     }
     document.getElementById("sendWhatsApp").addEventListener("click", () => {
       const msg = getMessage(); if (!msg) return;
@@ -178,7 +178,7 @@
     document.getElementById("sendEmail").addEventListener("click", () => {
       const msg = getMessage(); if (!msg) return;
       if (!emailReady) { alert("Please add your business email in the website setup section first."); return; }
-      window.location.href = "mailto:" + BUSINESS_EMAIL + "?subject=" + encodeURIComponent("Service enquiry - Your Digital Assistant") + "&body=" + encodeURIComponent(msg);
+      window.location.href = "mailto:" + BUSINESS_EMAIL + "?subject=" + encodeURIComponent("Service enquiry - Naledi's Digital Assistant") + "&body=" + encodeURIComponent(msg);
     });
   </script>
 </body>
